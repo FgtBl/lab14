@@ -1,0 +1,50 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.sum
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data files
+reviews_raw.json
+reviews_buffered.json
+reviews_graceful.json
+reviews_cleaned.csv
+reviews_cleaned.json
+reviews_cleaned.parquet
+aggregated_reviews.csv
+aggregated_reviews.json
+duckdb_export/
+
+# Visualizations
+charts/*.png
+
+# DuckDB
+*.db
+*.wal
